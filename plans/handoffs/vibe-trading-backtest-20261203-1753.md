@@ -1,5 +1,13 @@
 # HANDOFF: Vibe-Trading spot và perpetual backtest PoC
 
+## Kết quả phiên tiếp tục ngày 03/12/2026
+
+PoC Freqtrade đạt tiêu chí bàn giao. Bốn lượt chạy dùng cùng snapshot, kết quả hai lượt của mỗi thị trường khớp chính xác và cả 5 giao dịch perpetual khớp funding. Snapshot và bundle nằm trong `results/` của máy đã chạy. [Báo cáo PoC](../reports/backtest-261203-1909-vibe-trading.md)
+
+Hai thử nghiệm tiếp theo cũng đã hoàn tất. [Backtest perpetual 2×](../reports/backtest-261203-1923-vibe-trading-2x.md) · [Kiểm định sizing theo rủi ro và EMA 200](../reports/backtest-261203-2026-freqtrade-weekly-risk.md)
+
+Các phần dưới đây ghi lại trạng thái và kế hoạch tại thời điểm bàn giao ban đầu, lúc 17:53 ICT.
+
 ## Mission and current status
 
 Tiếp tục PoC backtest BTC spot và linear perpetual 1h trên cùng venue. Mỗi thị trường cần chạy hai lần trên cùng snapshot đầu vào và đối chiếu kết quả. Phiên nghiên cứu đã hoàn tất khảo sát kiến trúc và chốt yêu cầu tái lập với người dùng. **Chưa cài Freqtrade, chưa tải dataset, chưa tạo strategy, chưa chạy backtest.**
